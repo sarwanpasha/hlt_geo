@@ -1,4 +1,4 @@
-# Gated Robust Aggregation of Neural Pointmaps
+# hlt_geo
 
 Code and experimental results for a robust-aggregation method for fusing 3D
 pointmaps predicted by feed-forward neural reconstruction models (MASt3R,
