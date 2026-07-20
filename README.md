@@ -26,7 +26,5 @@ data-driven robust scales.
 - `results/` - all measured outputs (`*.json`, `*.txt`) plus:
   - `VALIDATION_LOG.md` - the run-by-run ledger (every experiment, including
     the honest negative results and dead ends).
-- `PROJECT_LOG.md` - narrative overview: goals, what worked, what failed, and
-  how to reproduce.
 
 
