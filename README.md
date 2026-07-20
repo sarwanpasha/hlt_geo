@@ -24,7 +24,5 @@ data-driven robust scales.
   - `agg_*.py` - aggregate per-scene results into tables.
   - `*.sbatch` - Slurm job scripts.
 - `results/` - all measured outputs (`*.json`, `*.txt`) plus:
-  - `VALIDATION_LOG.md` - the run-by-run ledger (every experiment, including
-    the honest negative results and dead ends).
 
 
