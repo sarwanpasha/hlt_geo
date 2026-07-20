@@ -1,0 +1,46 @@
+{
+  "gap_dG_m_over_diam__scanR_N16": {
+    "R0.3": {
+      "eta_max": 0.017,
+      "eta_mean": 0.0093
+    },
+    "R0.6": {
+      "eta_max": 0.0535,
+      "eta_mean": 0.0315
+    },
+    "R0.9": {
+      "eta_max": 0.1371,
+      "eta_mean": 0.0609
+    },
+    "R0.99": {
+      "eta_max": 0.1129,
+      "eta_mean": 0.0626
+    },
+    "R0.999": {
+      "eta_max": 0.1243,
+      "eta_mean": 0.0631
+    }
+  },
+  "gap_dG_m_over_diam__scanN_R0.9": {
+    "N3": {
+      "eta_max": 0.3308,
+      "eta_mean": 0.1654
+    },
+    "N8": {
+      "eta_max": 0.1988,
+      "eta_mean": 0.09
+    },
+    "N16": {
+      "eta_max": 0.1234,
+      "eta_mean": 0.062
+    },
+    "N32": {
+      "eta_max": 0.0742,
+      "eta_mean": 0.0413
+    },
+    "N64": {
+      "eta_max": 0.0497,
+      "eta_mean": 0.0275
+    }
+  }
+}

@@ -1,0 +1,403 @@
+{
+  "seq": "rgbd_dataset_freiburg3_long_office_household",
+  "cam": "freiburg3",
+  "SCALE": 0.3376,
+  "nframes": 28,
+  "backbone": "vggt",
+  "real_p0.0": {
+    "n": 674,
+    "dense": {
+      "med": 0.0193,
+      "mean": 0.0271,
+      "acc10": 0.972,
+      "acc5": 0.895,
+      "gain_vs_dense": 0.0
+    },
+    "huber": {
+      "med": 0.0184,
+      "mean": 0.0267,
+      "acc10": 0.978,
+      "acc5": 0.889,
+      "gain_vs_dense": 0.047
+    },
+    "tukey": {
+      "med": 0.0186,
+      "mean": 0.0269,
+      "acc10": 0.976,
+      "acc5": 0.889,
+      "gain_vs_dense": 0.036
+    },
+    "median": {
+      "med": 0.0194,
+      "mean": 0.0277,
+      "acc10": 0.978,
+      "acc5": 0.878,
+      "gain_vs_dense": -0.005
+    },
+    "geomedian": {
+      "med": 0.0184,
+      "mean": 0.0272,
+      "acc10": 0.976,
+      "acc5": 0.881,
+      "gain_vs_dense": 0.047
+    },
+    "trimmed": {
+      "med": 0.0193,
+      "mean": 0.0279,
+      "acc10": 0.981,
+      "acc5": 0.875,
+      "gain_vs_dense": 0.0
+    },
+    "ransac": {
+      "med": 0.0207,
+      "mean": 0.0295,
+      "acc10": 0.973,
+      "acc5": 0.858,
+      "gain_vs_dense": -0.073
+    },
+    "gwgm": {
+      "med": 0.0197,
+      "mean": 0.0287,
+      "acc10": 0.976,
+      "acc5": 0.865,
+      "gain_vs_dense": -0.021
+    },
+    "cgm": {
+      "med": 0.0204,
+      "mean": 0.0303,
+      "acc10": 0.973,
+      "acc5": 0.85,
+      "gain_vs_dense": -0.057
+    }
+  },
+  "real_p0.2": {
+    "n": 674,
+    "dense": {
+      "med": 0.0386,
+      "mean": 0.0522,
+      "acc10": 0.877,
+      "acc5": 0.614,
+      "gain_vs_dense": 0.0
+    },
+    "huber": {
+      "med": 0.0215,
+      "mean": 0.0318,
+      "acc10": 0.957,
+      "acc5": 0.85,
+      "gain_vs_dense": 0.443
+    },
+    "tukey": {
+      "med": 0.0205,
+      "mean": 0.0314,
+      "acc10": 0.96,
+      "acc5": 0.852,
+      "gain_vs_dense": 0.469
+    },
+    "median": {
+      "med": 0.0221,
+      "mean": 0.0373,
+      "acc10": 0.942,
+      "acc5": 0.826,
+      "gain_vs_dense": 0.427
+    },
+    "geomedian": {
+      "med": 0.0197,
+      "mean": 0.0281,
+      "acc10": 0.976,
+      "acc5": 0.883,
+      "gain_vs_dense": 0.49
+    },
+    "trimmed": {
+      "med": 0.022,
+      "mean": 0.0339,
+      "acc10": 0.954,
+      "acc5": 0.822,
+      "gain_vs_dense": 0.43
+    },
+    "ransac": {
+      "med": 0.0254,
+      "mean": 0.0509,
+      "acc10": 0.88,
+      "acc5": 0.728,
+      "gain_vs_dense": 0.342
+    },
+    "gwgm": {
+      "med": 0.0214,
+      "mean": 0.0302,
+      "acc10": 0.975,
+      "acc5": 0.852,
+      "gain_vs_dense": 0.446
+    },
+    "cgm": {
+      "med": 0.021,
+      "mean": 0.0305,
+      "acc10": 0.973,
+      "acc5": 0.847,
+      "gain_vs_dense": 0.456
+    }
+  },
+  "real_p0.4": {
+    "n": 674,
+    "dense": {
+      "med": 0.0595,
+      "mean": 0.0797,
+      "acc10": 0.739,
+      "acc5": 0.398,
+      "gain_vs_dense": 0.0
+    },
+    "huber": {
+      "med": 0.0276,
+      "mean": 0.0508,
+      "acc10": 0.852,
+      "acc5": 0.705,
+      "gain_vs_dense": 0.536
+    },
+    "tukey": {
+      "med": 0.0269,
+      "mean": 0.0488,
+      "acc10": 0.864,
+      "acc5": 0.72,
+      "gain_vs_dense": 0.548
+    },
+    "median": {
+      "med": 0.0275,
+      "mean": 0.0628,
+      "acc10": 0.849,
+      "acc5": 0.733,
+      "gain_vs_dense": 0.538
+    },
+    "geomedian": {
+      "med": 0.0204,
+      "mean": 0.0324,
+      "acc10": 0.969,
+      "acc5": 0.871,
+      "gain_vs_dense": 0.657
+    },
+    "trimmed": {
+      "med": 0.034,
+      "mean": 0.0572,
+      "acc10": 0.866,
+      "acc5": 0.659,
+      "gain_vs_dense": 0.429
+    },
+    "ransac": {
+      "med": 0.0374,
+      "mean": 0.078,
+      "acc10": 0.767,
+      "acc5": 0.589,
+      "gain_vs_dense": 0.371
+    },
+    "gwgm": {
+      "med": 0.022,
+      "mean": 0.0391,
+      "acc10": 0.957,
+      "acc5": 0.852,
+      "gain_vs_dense": 0.63
+    },
+    "cgm": {
+      "med": 0.0219,
+      "mean": 0.0427,
+      "acc10": 0.947,
+      "acc5": 0.838,
+      "gain_vs_dense": 0.632
+    }
+  },
+  "adv_p0.0": {
+    "n": 674,
+    "dense": {
+      "med": 0.0193,
+      "mean": 0.0271,
+      "acc10": 0.972,
+      "acc5": 0.895,
+      "gain_vs_dense": 0.0
+    },
+    "huber": {
+      "med": 0.0184,
+      "mean": 0.0267,
+      "acc10": 0.978,
+      "acc5": 0.889,
+      "gain_vs_dense": 0.047
+    },
+    "tukey": {
+      "med": 0.0186,
+      "mean": 0.0269,
+      "acc10": 0.976,
+      "acc5": 0.889,
+      "gain_vs_dense": 0.036
+    },
+    "median": {
+      "med": 0.0194,
+      "mean": 0.0277,
+      "acc10": 0.978,
+      "acc5": 0.878,
+      "gain_vs_dense": -0.005
+    },
+    "geomedian": {
+      "med": 0.0184,
+      "mean": 0.0272,
+      "acc10": 0.976,
+      "acc5": 0.881,
+      "gain_vs_dense": 0.047
+    },
+    "trimmed": {
+      "med": 0.0193,
+      "mean": 0.0279,
+      "acc10": 0.981,
+      "acc5": 0.875,
+      "gain_vs_dense": 0.0
+    },
+    "ransac": {
+      "med": 0.0209,
+      "mean": 0.0305,
+      "acc10": 0.967,
+      "acc5": 0.85,
+      "gain_vs_dense": -0.083
+    },
+    "gwgm": {
+      "med": 0.0197,
+      "mean": 0.0287,
+      "acc10": 0.976,
+      "acc5": 0.865,
+      "gain_vs_dense": -0.021
+    },
+    "cgm": {
+      "med": 0.0204,
+      "mean": 0.0303,
+      "acc10": 0.973,
+      "acc5": 0.85,
+      "gain_vs_dense": -0.057
+    }
+  },
+  "adv_p0.2": {
+    "n": 674,
+    "dense": {
+      "med": 0.21,
+      "mean": 0.2335,
+      "acc10": 0.261,
+      "acc5": 0.168,
+      "gain_vs_dense": 0.0
+    },
+    "huber": {
+      "med": 0.047,
+      "mean": 0.1438,
+      "acc10": 0.644,
+      "acc5": 0.516,
+      "gain_vs_dense": 0.776
+    },
+    "tukey": {
+      "med": 0.028,
+      "mean": 0.135,
+      "acc10": 0.671,
+      "acc5": 0.61,
+      "gain_vs_dense": 0.867
+    },
+    "median": {
+      "med": 0.0206,
+      "mean": 0.0343,
+      "acc10": 0.947,
+      "acc5": 0.834,
+      "gain_vs_dense": 0.902
+    },
+    "geomedian": {
+      "med": 0.0296,
+      "mean": 0.0928,
+      "acc10": 0.81,
+      "acc5": 0.678,
+      "gain_vs_dense": 0.859
+    },
+    "trimmed": {
+      "med": 0.0241,
+      "mean": 0.0674,
+      "acc10": 0.829,
+      "acc5": 0.727,
+      "gain_vs_dense": 0.885
+    },
+    "ransac": {
+      "med": 0.0271,
+      "mean": 0.112,
+      "acc10": 0.789,
+      "acc5": 0.699,
+      "gain_vs_dense": 0.871
+    },
+    "gwgm": {
+      "med": 0.0198,
+      "mean": 0.0298,
+      "acc10": 0.973,
+      "acc5": 0.862,
+      "gain_vs_dense": 0.906
+    },
+    "cgm": {
+      "med": 0.0201,
+      "mean": 0.0321,
+      "acc10": 0.967,
+      "acc5": 0.85,
+      "gain_vs_dense": 0.904
+    }
+  },
+  "adv_p0.4": {
+    "n": 674,
+    "dense": {
+      "med": 0.273,
+      "mean": 0.2965,
+      "acc10": 0.11,
+      "acc5": 0.042,
+      "gain_vs_dense": 0.0
+    },
+    "huber": {
+      "med": 0.1897,
+      "mean": 0.2301,
+      "acc10": 0.329,
+      "acc5": 0.197,
+      "gain_vs_dense": 0.305
+    },
+    "tukey": {
+      "med": 0.1929,
+      "mean": 0.2169,
+      "acc10": 0.409,
+      "acc5": 0.353,
+      "gain_vs_dense": 0.293
+    },
+    "median": {
+      "med": 0.0275,
+      "mean": 0.0577,
+      "acc10": 0.869,
+      "acc5": 0.742,
+      "gain_vs_dense": 0.899
+    },
+    "geomedian": {
+      "med": 0.0706,
+      "mean": 0.1759,
+      "acc10": 0.556,
+      "acc5": 0.43,
+      "gain_vs_dense": 0.741
+    },
+    "trimmed": {
+      "med": 0.1252,
+      "mean": 0.1723,
+      "acc10": 0.444,
+      "acc5": 0.306,
+      "gain_vs_dense": 0.541
+    },
+    "ransac": {
+      "med": 0.0642,
+      "mean": 0.2057,
+      "acc10": 0.549,
+      "acc5": 0.469,
+      "gain_vs_dense": 0.765
+    },
+    "gwgm": {
+      "med": 0.0224,
+      "mean": 0.0436,
+      "acc10": 0.942,
+      "acc5": 0.825,
+      "gain_vs_dense": 0.918
+    },
+    "cgm": {
+      "med": 0.0225,
+      "mean": 0.0539,
+      "acc10": 0.924,
+      "acc5": 0.82,
+      "gain_vs_dense": 0.918
+    }
+  }
+}

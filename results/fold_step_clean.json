@@ -1,0 +1,14 @@
+{
+ "claim": "Riemannian grad of two-point F vanishes at the fold point (=> fold IS the 2pt Frechet mean)",
+ "n": 900,
+ "rel_gradnorm_max": 4.676418079911567e-14,
+ "rel_gradnorm_mean": 5.062577661943041e-16,
+ "worst": {
+  "rel": 4.676418079911567e-14,
+  "D": 8,
+  "R": 0.99,
+  "gRn": 2.5583427530271153e-13,
+  "gEn": 1.8136575542397827e-12,
+  "dgx": 5.470731464358352
+ }
+}

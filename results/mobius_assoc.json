@@ -1,0 +1,16 @@
+{
+  "leftfold": {
+    "assoc_resid_max": 0.10422,
+    "assoc_resid_mean": 0.01371,
+    "C_bound_max": 1.3653,
+    "C_bound_mean": 0.3527,
+    "n": 900
+  },
+  "frechet": {
+    "assoc_resid_max": 0.05368,
+    "assoc_resid_mean": 0.00694,
+    "C_bound_max": 0.6978,
+    "C_bound_mean": 0.2149,
+    "n": 900
+  }
+}

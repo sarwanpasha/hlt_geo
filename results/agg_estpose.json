@@ -1,0 +1,266 @@
+{
+  "per": {
+    "chess": {
+      "p0.0": {
+        "median": 0.5525,
+        "geomedian": 0.5629,
+        "trimmed": 0.5574,
+        "ransac": 0.5832,
+        "gwgm": 0.5616,
+        "cgm": 0.5792
+      },
+      "p0.2": {
+        "median": 0.5567,
+        "geomedian": 0.644,
+        "trimmed": 0.5577,
+        "ransac": 0.648,
+        "gwgm": 0.5705,
+        "cgm": 0.5798
+      },
+      "p0.4": {
+        "median": 0.5632,
+        "geomedian": 0.6448,
+        "trimmed": 0.6163,
+        "ransac": 0.7174,
+        "gwgm": 0.5818,
+        "cgm": 0.5827
+      }
+    },
+    "fire": {
+      "p0.0": {
+        "median": 0.3371,
+        "geomedian": 0.3387,
+        "trimmed": 0.324,
+        "ransac": 0.405,
+        "gwgm": 0.3535,
+        "cgm": 0.3556
+      },
+      "p0.2": {
+        "median": 0.3404,
+        "geomedian": 0.486,
+        "trimmed": 0.3582,
+        "ransac": 0.4945,
+        "gwgm": 0.3559,
+        "cgm": 0.3652
+      },
+      "p0.4": {
+        "median": 0.3583,
+        "geomedian": 0.4899,
+        "trimmed": 0.4232,
+        "ransac": 0.5311,
+        "gwgm": 0.3844,
+        "cgm": 0.3847
+      }
+    },
+    "heads": {
+      "p0.0": {
+        "median": 0.3039,
+        "geomedian": 0.3116,
+        "trimmed": 0.3058,
+        "ransac": 0.3187,
+        "gwgm": 0.3086,
+        "cgm": 0.3141
+      },
+      "p0.2": {
+        "median": 0.3035,
+        "geomedian": 0.3217,
+        "trimmed": 0.3062,
+        "ransac": 0.3311,
+        "gwgm": 0.3079,
+        "cgm": 0.312
+      },
+      "p0.4": {
+        "median": 0.3046,
+        "geomedian": 0.3156,
+        "trimmed": 0.3189,
+        "ransac": 0.3302,
+        "gwgm": 0.3087,
+        "cgm": 0.313
+      }
+    },
+    "office": {
+      "p0.0": {
+        "median": 0.4512,
+        "geomedian": 0.4429,
+        "trimmed": 0.4311,
+        "ransac": 0.5271,
+        "gwgm": 0.464,
+        "cgm": 0.4766
+      },
+      "p0.2": {
+        "median": 0.4592,
+        "geomedian": 0.5302,
+        "trimmed": 0.4658,
+        "ransac": 0.6143,
+        "gwgm": 0.4645,
+        "cgm": 0.48
+      },
+      "p0.4": {
+        "median": 0.4586,
+        "geomedian": 0.537,
+        "trimmed": 0.5244,
+        "ransac": 0.6317,
+        "gwgm": 0.4904,
+        "cgm": 0.4939
+      }
+    },
+    "pumpkin": {
+      "p0.0": {
+        "median": 0.7886,
+        "geomedian": 0.7926,
+        "trimmed": 0.7812,
+        "ransac": 0.8402,
+        "gwgm": 0.8255,
+        "cgm": 0.8726
+      },
+      "p0.2": {
+        "median": 0.7709,
+        "geomedian": 0.7865,
+        "trimmed": 0.7697,
+        "ransac": 0.8797,
+        "gwgm": 0.815,
+        "cgm": 0.8634
+      },
+      "p0.4": {
+        "median": 0.7583,
+        "geomedian": 0.8045,
+        "trimmed": 0.8258,
+        "ransac": 0.9392,
+        "gwgm": 0.8312,
+        "cgm": 0.8588
+      }
+    },
+    "redkitchen": {
+      "p0.0": {
+        "median": 0.5711,
+        "geomedian": 0.5532,
+        "trimmed": 0.5678,
+        "ransac": 0.6274,
+        "gwgm": 0.5785,
+        "cgm": 0.5952
+      },
+      "p0.2": {
+        "median": 0.577,
+        "geomedian": 0.6289,
+        "trimmed": 0.5886,
+        "ransac": 0.6781,
+        "gwgm": 0.592,
+        "cgm": 0.5934
+      },
+      "p0.4": {
+        "median": 0.5882,
+        "geomedian": 0.6448,
+        "trimmed": 0.6085,
+        "ransac": 0.6925,
+        "gwgm": 0.618,
+        "cgm": 0.6206
+      }
+    },
+    "stairs": {
+      "p0.0": {
+        "median": 0.6734,
+        "geomedian": 0.6985,
+        "trimmed": 0.6886,
+        "ransac": 0.7441,
+        "gwgm": 0.6997,
+        "cgm": 0.7269
+      },
+      "p0.2": {
+        "median": 0.6816,
+        "geomedian": 0.7499,
+        "trimmed": 0.6997,
+        "ransac": 0.7958,
+        "gwgm": 0.711,
+        "cgm": 0.722
+      },
+      "p0.4": {
+        "median": 0.6826,
+        "geomedian": 0.7458,
+        "trimmed": 0.7379,
+        "ransac": 0.8332,
+        "gwgm": 0.7084,
+        "cgm": 0.7208
+      }
+    }
+  },
+  "mean": {
+    "p0.0": {
+      "median": [
+        0.5254,
+        0.1751
+      ],
+      "geomedian": [
+        0.5286,
+        0.1783
+      ],
+      "trimmed": [
+        0.5223,
+        0.1791
+      ],
+      "ransac": [
+        0.578,
+        0.1819
+      ],
+      "gwgm": [
+        0.5416,
+        0.184
+      ],
+      "cgm": [
+        0.56,
+        0.1985
+      ]
+    },
+    "p0.2": {
+      "median": [
+        0.527,
+        0.1713
+      ],
+      "geomedian": [
+        0.5925,
+        0.1607
+      ],
+      "trimmed": [
+        0.5351,
+        0.1703
+      ],
+      "ransac": [
+        0.6345,
+        0.1827
+      ],
+      "gwgm": [
+        0.5453,
+        0.1834
+      ],
+      "cgm": [
+        0.5594,
+        0.1939
+      ]
+    },
+    "p0.4": {
+      "median": [
+        0.5305,
+        0.166
+      ],
+      "geomedian": [
+        0.5975,
+        0.1653
+      ],
+      "trimmed": [
+        0.5793,
+        0.1748
+      ],
+      "ransac": [
+        0.6679,
+        0.1992
+      ],
+      "gwgm": [
+        0.5604,
+        0.1818
+      ],
+      "cgm": [
+        0.5678,
+        0.1893
+      ]
+    }
+  }
+}

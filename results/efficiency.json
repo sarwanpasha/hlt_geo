@@ -1,0 +1,47 @@
+{
+  "N8": {
+    "dense": 5.06,
+    "median": 17.14,
+    "geomedian": 483.14,
+    "trimmed": 103.02,
+    "ransac": 3004.08,
+    "sfa": 181.45,
+    "agree": 259.32
+  },
+  "N16": {
+    "dense": 5.18,
+    "median": 16.0,
+    "geomedian": 284.79,
+    "trimmed": 100.93,
+    "ransac": 3027.95,
+    "sfa": 295.21,
+    "agree": 346.14
+  },
+  "N32": {
+    "dense": 5.64,
+    "median": 16.41,
+    "geomedian": 298.32,
+    "trimmed": 103.4,
+    "ransac": 3124.0,
+    "sfa": 519.88,
+    "agree": 533.04
+  },
+  "N64": {
+    "dense": 6.5,
+    "median": 16.86,
+    "geomedian": 270.1,
+    "trimmed": 107.35,
+    "ransac": 3248.97,
+    "sfa": 960.57,
+    "agree": 918.3
+  },
+  "N128": {
+    "dense": 7.89,
+    "median": 18.47,
+    "geomedian": 299.74,
+    "trimmed": 116.66,
+    "ransac": 3545.03,
+    "sfa": 1836.58,
+    "agree": 1682.55
+  }
+}

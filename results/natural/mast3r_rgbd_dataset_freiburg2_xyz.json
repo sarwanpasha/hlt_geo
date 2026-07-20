@@ -1,0 +1,62 @@
+{
+  "seq": "rgbd_dataset_freiburg2_xyz",
+  "backbone": "mast3r",
+  "n_clusters": 1150,
+  "frac_clusters_with_natural_coherent_hiconf_outlier": 0.06,
+  "n_flagged": 69,
+  "median_outlier_fraction": 0.0,
+  "dense": {
+    "med_all": 0.028,
+    "med_flagged": 0.0245,
+    "med_clean": 0.0281,
+    "acc5_all": 0.901
+  },
+  "huber": {
+    "med_all": 0.0289,
+    "med_flagged": 0.0265,
+    "med_clean": 0.0289,
+    "acc5_all": 0.89
+  },
+  "tukey": {
+    "med_all": 0.0289,
+    "med_flagged": 0.028,
+    "med_clean": 0.0289,
+    "acc5_all": 0.882
+  },
+  "median": {
+    "med_all": 0.0293,
+    "med_flagged": 0.0305,
+    "med_clean": 0.0292,
+    "acc5_all": 0.885
+  },
+  "geomedian": {
+    "med_all": 0.0289,
+    "med_flagged": 0.0304,
+    "med_clean": 0.0288,
+    "acc5_all": 0.88
+  },
+  "trimmed": {
+    "med_all": 0.03,
+    "med_flagged": 0.031,
+    "med_clean": 0.0299,
+    "acc5_all": 0.87
+  },
+  "ransac": {
+    "med_all": 0.0314,
+    "med_flagged": 0.033,
+    "med_clean": 0.0313,
+    "acc5_all": 0.822
+  },
+  "gwgm": {
+    "med_all": 0.0295,
+    "med_flagged": 0.0311,
+    "med_clean": 0.0295,
+    "acc5_all": 0.863
+  },
+  "cgm": {
+    "med_all": 0.0315,
+    "med_flagged": 0.0343,
+    "med_clean": 0.0312,
+    "acc5_all": 0.813
+  }
+}

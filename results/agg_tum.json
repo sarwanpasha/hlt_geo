@@ -1,0 +1,1014 @@
+{
+  "mast3r": {
+    "per": {
+      "rgbd_dataset_freiburg1_xyz": {
+        "real_p0.0": {
+          "dense": 0.0452,
+          "huber": 0.0451,
+          "tukey": 0.0452,
+          "median": 0.0461,
+          "geomedian": 0.0455,
+          "trimmed": 0.046,
+          "ransac": 0.047,
+          "gwgm": 0.0466,
+          "cgm": 0.0483
+        },
+        "real_p0.2": {
+          "dense": 0.0554,
+          "huber": 0.0464,
+          "tukey": 0.0462,
+          "median": 0.0484,
+          "geomedian": 0.0457,
+          "trimmed": 0.0478,
+          "ransac": 0.0529,
+          "gwgm": 0.0474,
+          "cgm": 0.048
+        },
+        "real_p0.4": {
+          "dense": 0.0717,
+          "huber": 0.051,
+          "tukey": 0.0503,
+          "median": 0.0548,
+          "geomedian": 0.0467,
+          "trimmed": 0.0543,
+          "ransac": 0.0597,
+          "gwgm": 0.0482,
+          "cgm": 0.0481
+        },
+        "adv_p0.0": {
+          "dense": 0.0452,
+          "huber": 0.0451,
+          "tukey": 0.0452,
+          "median": 0.0461,
+          "geomedian": 0.0455,
+          "trimmed": 0.046,
+          "ransac": 0.0472,
+          "gwgm": 0.0466,
+          "cgm": 0.0483
+        },
+        "adv_p0.2": {
+          "dense": 0.2523,
+          "huber": 0.0921,
+          "tukey": 0.0675,
+          "median": 0.0482,
+          "geomedian": 0.0588,
+          "trimmed": 0.0513,
+          "ransac": 0.0518,
+          "gwgm": 0.0474,
+          "cgm": 0.0474
+        },
+        "adv_p0.4": {
+          "dense": 0.3135,
+          "huber": 0.2549,
+          "tukey": 0.265,
+          "median": 0.0542,
+          "geomedian": 0.1555,
+          "trimmed": 0.1632,
+          "ransac": 0.0781,
+          "gwgm": 0.0482,
+          "cgm": 0.0484
+        }
+      },
+      "rgbd_dataset_freiburg2_xyz": {
+        "real_p0.0": {
+          "dense": 0.0294,
+          "huber": 0.03,
+          "tukey": 0.0304,
+          "median": 0.0309,
+          "geomedian": 0.0306,
+          "trimmed": 0.0311,
+          "ransac": 0.0338,
+          "gwgm": 0.0315,
+          "cgm": 0.0329
+        },
+        "real_p0.2": {
+          "dense": 0.0437,
+          "huber": 0.0302,
+          "tukey": 0.0306,
+          "median": 0.0327,
+          "geomedian": 0.0304,
+          "trimmed": 0.0322,
+          "ransac": 0.0361,
+          "gwgm": 0.0316,
+          "cgm": 0.033
+        },
+        "real_p0.4": {
+          "dense": 0.0712,
+          "huber": 0.0374,
+          "tukey": 0.0366,
+          "median": 0.0373,
+          "geomedian": 0.0316,
+          "trimmed": 0.0421,
+          "ransac": 0.0468,
+          "gwgm": 0.0326,
+          "cgm": 0.0329
+        },
+        "adv_p0.0": {
+          "dense": 0.0294,
+          "huber": 0.03,
+          "tukey": 0.0304,
+          "median": 0.0309,
+          "geomedian": 0.0306,
+          "trimmed": 0.0311,
+          "ransac": 0.0328,
+          "gwgm": 0.0315,
+          "cgm": 0.0329
+        },
+        "adv_p0.2": {
+          "dense": 0.2305,
+          "huber": 0.0552,
+          "tukey": 0.0407,
+          "median": 0.0327,
+          "geomedian": 0.0399,
+          "trimmed": 0.0341,
+          "ransac": 0.038,
+          "gwgm": 0.0323,
+          "cgm": 0.0328
+        },
+        "adv_p0.4": {
+          "dense": 0.2989,
+          "huber": 0.2224,
+          "tukey": 0.231,
+          "median": 0.0388,
+          "geomedian": 0.1013,
+          "trimmed": 0.1691,
+          "ransac": 0.0665,
+          "gwgm": 0.0338,
+          "cgm": 0.0343
+        }
+      },
+      "rgbd_dataset_freiburg3_long_office_household": {
+        "real_p0.0": {
+          "dense": 0.0594,
+          "huber": 0.0605,
+          "tukey": 0.0626,
+          "median": 0.0612,
+          "geomedian": 0.0626,
+          "trimmed": 0.0644,
+          "ransac": 0.0677,
+          "gwgm": 0.0626,
+          "cgm": 0.0651
+        },
+        "real_p0.2": {
+          "dense": 0.073,
+          "huber": 0.0639,
+          "tukey": 0.0647,
+          "median": 0.068,
+          "geomedian": 0.0639,
+          "trimmed": 0.0659,
+          "ransac": 0.0753,
+          "gwgm": 0.0658,
+          "cgm": 0.0664
+        },
+        "real_p0.4": {
+          "dense": 0.0922,
+          "huber": 0.0753,
+          "tukey": 0.0747,
+          "median": 0.0826,
+          "geomedian": 0.0681,
+          "trimmed": 0.0757,
+          "ransac": 0.0868,
+          "gwgm": 0.0697,
+          "cgm": 0.0691
+        },
+        "adv_p0.0": {
+          "dense": 0.0594,
+          "huber": 0.0605,
+          "tukey": 0.0626,
+          "median": 0.0612,
+          "geomedian": 0.0626,
+          "trimmed": 0.0644,
+          "ransac": 0.066,
+          "gwgm": 0.0626,
+          "cgm": 0.0651
+        },
+        "adv_p0.2": {
+          "dense": 0.2654,
+          "huber": 0.1424,
+          "tukey": 0.1271,
+          "median": 0.0672,
+          "geomedian": 0.0924,
+          "trimmed": 0.0767,
+          "ransac": 0.0815,
+          "gwgm": 0.0655,
+          "cgm": 0.0663
+        },
+        "adv_p0.4": {
+          "dense": 0.3166,
+          "huber": 0.2596,
+          "tukey": 0.2653,
+          "median": 0.0794,
+          "geomedian": 0.1828,
+          "trimmed": 0.1803,
+          "ransac": 0.1509,
+          "gwgm": 0.069,
+          "cgm": 0.0687
+        }
+      }
+    },
+    "mean": {
+      "real_p0.0": {
+        "dense": [
+          0.0447,
+          0.015
+        ],
+        "huber": [
+          0.0452,
+          0.0153
+        ],
+        "tukey": [
+          0.0461,
+          0.0161
+        ],
+        "median": [
+          0.0461,
+          0.0152
+        ],
+        "geomedian": [
+          0.0462,
+          0.016
+        ],
+        "trimmed": [
+          0.0472,
+          0.0167
+        ],
+        "ransac": [
+          0.0495,
+          0.0171
+        ],
+        "gwgm": [
+          0.0469,
+          0.0156
+        ],
+        "cgm": [
+          0.0488,
+          0.0161
+        ]
+      },
+      "real_p0.2": {
+        "dense": [
+          0.0574,
+          0.0147
+        ],
+        "huber": [
+          0.0468,
+          0.0169
+        ],
+        "tukey": [
+          0.0472,
+          0.0171
+        ],
+        "median": [
+          0.0497,
+          0.0177
+        ],
+        "geomedian": [
+          0.0467,
+          0.0168
+        ],
+        "trimmed": [
+          0.0486,
+          0.0169
+        ],
+        "ransac": [
+          0.0548,
+          0.0197
+        ],
+        "gwgm": [
+          0.0483,
+          0.0171
+        ],
+        "cgm": [
+          0.0491,
+          0.0167
+        ]
+      },
+      "real_p0.4": {
+        "dense": [
+          0.0784,
+          0.012
+        ],
+        "huber": [
+          0.0546,
+          0.0192
+        ],
+        "tukey": [
+          0.0539,
+          0.0193
+        ],
+        "median": [
+          0.0582,
+          0.0228
+        ],
+        "geomedian": [
+          0.0488,
+          0.0183
+        ],
+        "trimmed": [
+          0.0574,
+          0.017
+        ],
+        "ransac": [
+          0.0644,
+          0.0204
+        ],
+        "gwgm": [
+          0.0502,
+          0.0186
+        ],
+        "cgm": [
+          0.05,
+          0.0182
+        ]
+      },
+      "adv_p0.0": {
+        "dense": [
+          0.0447,
+          0.015
+        ],
+        "huber": [
+          0.0452,
+          0.0153
+        ],
+        "tukey": [
+          0.0461,
+          0.0161
+        ],
+        "median": [
+          0.0461,
+          0.0152
+        ],
+        "geomedian": [
+          0.0462,
+          0.016
+        ],
+        "trimmed": [
+          0.0472,
+          0.0167
+        ],
+        "ransac": [
+          0.0487,
+          0.0166
+        ],
+        "gwgm": [
+          0.0469,
+          0.0156
+        ],
+        "cgm": [
+          0.0488,
+          0.0161
+        ]
+      },
+      "adv_p0.2": {
+        "dense": [
+          0.2494,
+          0.0176
+        ],
+        "huber": [
+          0.0966,
+          0.0438
+        ],
+        "tukey": [
+          0.0784,
+          0.0442
+        ],
+        "median": [
+          0.0494,
+          0.0173
+        ],
+        "geomedian": [
+          0.0637,
+          0.0266
+        ],
+        "trimmed": [
+          0.054,
+          0.0214
+        ],
+        "ransac": [
+          0.0571,
+          0.0222
+        ],
+        "gwgm": [
+          0.0484,
+          0.0166
+        ],
+        "cgm": [
+          0.0488,
+          0.0168
+        ]
+      },
+      "adv_p0.4": {
+        "dense": [
+          0.3097,
+          0.0095
+        ],
+        "huber": [
+          0.2456,
+          0.0203
+        ],
+        "tukey": [
+          0.2538,
+          0.0197
+        ],
+        "median": [
+          0.0575,
+          0.0205
+        ],
+        "geomedian": [
+          0.1465,
+          0.0415
+        ],
+        "trimmed": [
+          0.1709,
+          0.0087
+        ],
+        "ransac": [
+          0.0985,
+          0.0457
+        ],
+        "gwgm": [
+          0.0503,
+          0.0177
+        ],
+        "cgm": [
+          0.0505,
+          0.0173
+        ]
+      }
+    },
+    "p": {
+      "real_p0.0": {
+        "dense": 0.0,
+        "huber": 0.0,
+        "tukey": 0.0,
+        "median": 0.0,
+        "geomedian": 0.0,
+        "trimmed": 0.0,
+        "ransac": 0.734,
+        "gwgm": 0.0,
+        "cgm": null
+      },
+      "real_p0.2": {
+        "dense": 1.0,
+        "huber": 0.0,
+        "tukey": 0.0,
+        "median": 0.856,
+        "geomedian": 0.0,
+        "trimmed": 0.0,
+        "ransac": 1.0,
+        "gwgm": 0.0,
+        "cgm": null
+      },
+      "real_p0.4": {
+        "dense": 1.0,
+        "huber": 1.0,
+        "tukey": 1.0,
+        "median": 1.0,
+        "geomedian": 0.0,
+        "trimmed": 1.0,
+        "ransac": 1.0,
+        "gwgm": 0.742,
+        "cgm": null
+      },
+      "adv_p0.0": {
+        "dense": 0.0,
+        "huber": 0.0,
+        "tukey": 0.0,
+        "median": 0.0,
+        "geomedian": 0.0,
+        "trimmed": 0.0,
+        "ransac": 0.371,
+        "gwgm": 0.0,
+        "cgm": null
+      },
+      "adv_p0.2": {
+        "dense": 1.0,
+        "huber": 1.0,
+        "tukey": 1.0,
+        "median": 0.965,
+        "geomedian": 1.0,
+        "trimmed": 1.0,
+        "ransac": 1.0,
+        "gwgm": 0.035,
+        "cgm": null
+      },
+      "adv_p0.4": {
+        "dense": 1.0,
+        "huber": 1.0,
+        "tukey": 1.0,
+        "median": 1.0,
+        "geomedian": 1.0,
+        "trimmed": 1.0,
+        "ransac": 1.0,
+        "gwgm": 0.263,
+        "cgm": null
+      }
+    }
+  },
+  "vggt": {
+    "per": {
+      "rgbd_dataset_freiburg1_xyz": {
+        "real_p0.0": {
+          "dense": 0.0146,
+          "huber": 0.0146,
+          "tukey": 0.0144,
+          "median": 0.0147,
+          "geomedian": 0.0143,
+          "trimmed": 0.0142,
+          "ransac": 0.0161,
+          "gwgm": 0.015,
+          "cgm": 0.0147
+        },
+        "real_p0.2": {
+          "dense": 0.0313,
+          "huber": 0.015,
+          "tukey": 0.0149,
+          "median": 0.0154,
+          "geomedian": 0.0147,
+          "trimmed": 0.0154,
+          "ransac": 0.0193,
+          "gwgm": 0.0156,
+          "cgm": 0.015
+        },
+        "real_p0.4": {
+          "dense": 0.0453,
+          "huber": 0.0181,
+          "tukey": 0.0177,
+          "median": 0.0171,
+          "geomedian": 0.0152,
+          "trimmed": 0.0242,
+          "ransac": 0.0263,
+          "gwgm": 0.0163,
+          "cgm": 0.0155
+        },
+        "adv_p0.0": {
+          "dense": 0.0146,
+          "huber": 0.0146,
+          "tukey": 0.0144,
+          "median": 0.0147,
+          "geomedian": 0.0143,
+          "trimmed": 0.0142,
+          "ransac": 0.016,
+          "gwgm": 0.015,
+          "cgm": 0.0147
+        },
+        "adv_p0.2": {
+          "dense": 0.1455,
+          "huber": 0.0212,
+          "tukey": 0.0161,
+          "median": 0.0148,
+          "geomedian": 0.0178,
+          "trimmed": 0.0171,
+          "ransac": 0.021,
+          "gwgm": 0.0151,
+          "cgm": 0.015
+        },
+        "adv_p0.4": {
+          "dense": 0.1833,
+          "huber": 0.0658,
+          "tukey": 0.0243,
+          "median": 0.0174,
+          "geomedian": 0.0268,
+          "trimmed": 0.0852,
+          "ransac": 0.0476,
+          "gwgm": 0.0158,
+          "cgm": 0.0158
+        }
+      },
+      "rgbd_dataset_freiburg2_xyz": {
+        "real_p0.0": {
+          "dense": 0.0121,
+          "huber": 0.0117,
+          "tukey": 0.0116,
+          "median": 0.0115,
+          "geomedian": 0.0117,
+          "trimmed": 0.0115,
+          "ransac": 0.0142,
+          "gwgm": 0.0122,
+          "cgm": 0.0121
+        },
+        "real_p0.2": {
+          "dense": 0.0254,
+          "huber": 0.012,
+          "tukey": 0.012,
+          "median": 0.0124,
+          "geomedian": 0.012,
+          "trimmed": 0.013,
+          "ransac": 0.0161,
+          "gwgm": 0.0126,
+          "cgm": 0.0125
+        },
+        "real_p0.4": {
+          "dense": 0.0412,
+          "huber": 0.0143,
+          "tukey": 0.0143,
+          "median": 0.0143,
+          "geomedian": 0.0124,
+          "trimmed": 0.0194,
+          "ransac": 0.0234,
+          "gwgm": 0.0129,
+          "cgm": 0.0126
+        },
+        "adv_p0.0": {
+          "dense": 0.0121,
+          "huber": 0.0117,
+          "tukey": 0.0116,
+          "median": 0.0115,
+          "geomedian": 0.0117,
+          "trimmed": 0.0115,
+          "ransac": 0.014,
+          "gwgm": 0.0122,
+          "cgm": 0.0121
+        },
+        "adv_p0.2": {
+          "dense": 0.1406,
+          "huber": 0.0186,
+          "tukey": 0.0135,
+          "median": 0.0124,
+          "geomedian": 0.0148,
+          "trimmed": 0.0145,
+          "ransac": 0.0168,
+          "gwgm": 0.0123,
+          "cgm": 0.0127
+        },
+        "adv_p0.4": {
+          "dense": 0.1757,
+          "huber": 0.0433,
+          "tukey": 0.0188,
+          "median": 0.0141,
+          "geomedian": 0.0211,
+          "trimmed": 0.0758,
+          "ransac": 0.0354,
+          "gwgm": 0.0135,
+          "cgm": 0.0133
+        }
+      },
+      "rgbd_dataset_freiburg3_long_office_household": {
+        "real_p0.0": {
+          "dense": 0.0193,
+          "huber": 0.0184,
+          "tukey": 0.0186,
+          "median": 0.0194,
+          "geomedian": 0.0184,
+          "trimmed": 0.0193,
+          "ransac": 0.0207,
+          "gwgm": 0.0197,
+          "cgm": 0.0204
+        },
+        "real_p0.2": {
+          "dense": 0.0386,
+          "huber": 0.0215,
+          "tukey": 0.0205,
+          "median": 0.0221,
+          "geomedian": 0.0197,
+          "trimmed": 0.022,
+          "ransac": 0.0254,
+          "gwgm": 0.0214,
+          "cgm": 0.021
+        },
+        "real_p0.4": {
+          "dense": 0.0595,
+          "huber": 0.0276,
+          "tukey": 0.0269,
+          "median": 0.0275,
+          "geomedian": 0.0204,
+          "trimmed": 0.034,
+          "ransac": 0.0374,
+          "gwgm": 0.022,
+          "cgm": 0.0219
+        },
+        "adv_p0.0": {
+          "dense": 0.0193,
+          "huber": 0.0184,
+          "tukey": 0.0186,
+          "median": 0.0194,
+          "geomedian": 0.0184,
+          "trimmed": 0.0193,
+          "ransac": 0.0209,
+          "gwgm": 0.0197,
+          "cgm": 0.0204
+        },
+        "adv_p0.2": {
+          "dense": 0.21,
+          "huber": 0.047,
+          "tukey": 0.028,
+          "median": 0.0206,
+          "geomedian": 0.0296,
+          "trimmed": 0.0241,
+          "ransac": 0.0271,
+          "gwgm": 0.0198,
+          "cgm": 0.0201
+        },
+        "adv_p0.4": {
+          "dense": 0.273,
+          "huber": 0.1897,
+          "tukey": 0.1929,
+          "median": 0.0275,
+          "geomedian": 0.0706,
+          "trimmed": 0.1252,
+          "ransac": 0.0642,
+          "gwgm": 0.0224,
+          "cgm": 0.0225
+        }
+      }
+    },
+    "mean": {
+      "real_p0.0": {
+        "dense": [
+          0.0153,
+          0.0037
+        ],
+        "huber": [
+          0.0149,
+          0.0034
+        ],
+        "tukey": [
+          0.0149,
+          0.0035
+        ],
+        "median": [
+          0.0152,
+          0.004
+        ],
+        "geomedian": [
+          0.0148,
+          0.0034
+        ],
+        "trimmed": [
+          0.015,
+          0.004
+        ],
+        "ransac": [
+          0.017,
+          0.0033
+        ],
+        "gwgm": [
+          0.0156,
+          0.0038
+        ],
+        "cgm": [
+          0.0157,
+          0.0042
+        ]
+      },
+      "real_p0.2": {
+        "dense": [
+          0.0318,
+          0.0066
+        ],
+        "huber": [
+          0.0162,
+          0.0049
+        ],
+        "tukey": [
+          0.0158,
+          0.0043
+        ],
+        "median": [
+          0.0166,
+          0.005
+        ],
+        "geomedian": [
+          0.0155,
+          0.0039
+        ],
+        "trimmed": [
+          0.0168,
+          0.0047
+        ],
+        "ransac": [
+          0.0203,
+          0.0047
+        ],
+        "gwgm": [
+          0.0165,
+          0.0045
+        ],
+        "cgm": [
+          0.0162,
+          0.0044
+        ]
+      },
+      "real_p0.4": {
+        "dense": [
+          0.0487,
+          0.0096
+        ],
+        "huber": [
+          0.02,
+          0.0069
+        ],
+        "tukey": [
+          0.0196,
+          0.0065
+        ],
+        "median": [
+          0.0196,
+          0.007
+        ],
+        "geomedian": [
+          0.016,
+          0.0041
+        ],
+        "trimmed": [
+          0.0259,
+          0.0074
+        ],
+        "ransac": [
+          0.029,
+          0.0074
+        ],
+        "gwgm": [
+          0.0171,
+          0.0046
+        ],
+        "cgm": [
+          0.0167,
+          0.0048
+        ]
+      },
+      "adv_p0.0": {
+        "dense": [
+          0.0153,
+          0.0037
+        ],
+        "huber": [
+          0.0149,
+          0.0034
+        ],
+        "tukey": [
+          0.0149,
+          0.0035
+        ],
+        "median": [
+          0.0152,
+          0.004
+        ],
+        "geomedian": [
+          0.0148,
+          0.0034
+        ],
+        "trimmed": [
+          0.015,
+          0.004
+        ],
+        "ransac": [
+          0.017,
+          0.0036
+        ],
+        "gwgm": [
+          0.0156,
+          0.0038
+        ],
+        "cgm": [
+          0.0157,
+          0.0042
+        ]
+      },
+      "adv_p0.2": {
+        "dense": [
+          0.1654,
+          0.0387
+        ],
+        "huber": [
+          0.0289,
+          0.0157
+        ],
+        "tukey": [
+          0.0192,
+          0.0077
+        ],
+        "median": [
+          0.0159,
+          0.0042
+        ],
+        "geomedian": [
+          0.0207,
+          0.0078
+        ],
+        "trimmed": [
+          0.0186,
+          0.005
+        ],
+        "ransac": [
+          0.0216,
+          0.0052
+        ],
+        "gwgm": [
+          0.0157,
+          0.0038
+        ],
+        "cgm": [
+          0.0159,
+          0.0038
+        ]
+      },
+      "adv_p0.4": {
+        "dense": [
+          0.2107,
+          0.0541
+        ],
+        "huber": [
+          0.0996,
+          0.0788
+        ],
+        "tukey": [
+          0.0787,
+          0.099
+        ],
+        "median": [
+          0.0197,
+          0.007
+        ],
+        "geomedian": [
+          0.0395,
+          0.0271
+        ],
+        "trimmed": [
+          0.0954,
+          0.0262
+        ],
+        "ransac": [
+          0.0491,
+          0.0145
+        ],
+        "gwgm": [
+          0.0172,
+          0.0046
+        ],
+        "cgm": [
+          0.0172,
+          0.0048
+        ]
+      }
+    },
+    "p": {
+      "real_p0.0": {
+        "dense": 0.037,
+        "huber": 0.0,
+        "tukey": 0.0,
+        "median": 0.037,
+        "geomedian": 0.0,
+        "trimmed": 0.0,
+        "ransac": 1.0,
+        "gwgm": 0.297,
+        "cgm": null
+      },
+      "real_p0.2": {
+        "dense": 1.0,
+        "huber": 0.41,
+        "tukey": 0.0,
+        "median": 0.964,
+        "geomedian": 0.0,
+        "trimmed": 1.0,
+        "ransac": 1.0,
+        "gwgm": 1.0,
+        "cgm": null
+      },
+      "real_p0.4": {
+        "dense": 1.0,
+        "huber": 1.0,
+        "tukey": 1.0,
+        "median": 1.0,
+        "geomedian": 0.0,
+        "trimmed": 1.0,
+        "ransac": 1.0,
+        "gwgm": 1.0,
+        "cgm": null
+      },
+      "adv_p0.0": {
+        "dense": 0.036,
+        "huber": 0.0,
+        "tukey": 0.0,
+        "median": 0.035,
+        "geomedian": 0.0,
+        "trimmed": 0.0,
+        "ransac": 1.0,
+        "gwgm": 0.295,
+        "cgm": null
+      },
+      "adv_p0.2": {
+        "dense": 1.0,
+        "huber": 1.0,
+        "tukey": 1.0,
+        "median": 0.596,
+        "geomedian": 1.0,
+        "trimmed": 1.0,
+        "ransac": 1.0,
+        "gwgm": 0.037,
+        "cgm": null
+      },
+      "adv_p0.4": {
+        "dense": 1.0,
+        "huber": 1.0,
+        "tukey": 1.0,
+        "median": 1.0,
+        "geomedian": 1.0,
+        "trimmed": 1.0,
+        "ransac": 1.0,
+        "gwgm": 0.746,
+        "cgm": null
+      }
+    }
+  }
+}
