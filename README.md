@@ -29,17 +29,4 @@ data-driven robust scales.
 - `PROJECT_LOG.md` - narrative overview: goals, what worked, what failed, and
   how to reproduce.
 
-## Reproducing
 
-See `PROJECT_LOG.md` section 6. In brief: activate a PyTorch environment
-(torch 2.8 + CUDA), run the synthetic checks directly with Python, and submit
-the real-data benchmarks with the provided Slurm scripts. Heavy jobs must go
-through the scheduler, not an interactive login node.
-
-## Notes
-
-- All numbers in the results and the paper are measured, never fabricated.
-- Absolute filesystem paths, usernames, host names, account names, and IP
-  addresses have been replaced with placeholders such as `<PROJECT_ROOT>`,
-  `<USER>`, `<ACCOUNT>`, `<HOST>`, and `<IP>`. Set these to your own values
-  before running.
