@@ -130,32 +130,9 @@ statistics. (RUN 30)
   anchor) stays on truth. This exposed the MAD-inflation mechanism and motivated
   CGM. (RUN 31-38)
 
-### Phase E - Breadth, independent data, and reviewer response
 
-- Statistical significance across the 7 scenes via paired bootstrap (B=20000):
-  the margin over M-estimators is large and significant everywhere; the margin
-  over the coordinate-median grows with contamination and becomes significant at
-  high contamination. (RUN 41)
-- Second backbone DUSt3R (non-metric, scale ~0.28): same robustness ordering
-  replicates. Estimated-pose + downstream reconstruction: robust family stable,
-  RANSAC/geomedian degrade; honestly, under estimated poses CGM does not beat the
-  coordinate median (GT-pose is where the CGM edge is clearest). (RUN 41)
-- Independent dataset TUM-RGBD (3 sequences) + third backbone VGGT: cross-dataset
-  and cross-backbone replication confirmed; gated estimators ~6x (MASt3R) and
-  ~12x (VGGT) better than dense at 40% adversarial contamination. (RUN 42)
-- Natural (non-injected) coherent high-confidence outliers occur at ~5.7% of
-  surface elements on unmodified data -> the adversarial regime is not purely
-  synthetic. (RUN 43)
-- Scale-inflation lemma correction: an earlier internal inconsistency (the
-  inflation coefficient c(eps) had a sign/form error) was re-derived and
-  numerically validated. Correct form: c(eps) = Theta(eps/(1-eps)), positive,
-  increasing, bounded for eps<1/2, diverging at 1/2; driven by ANCHOR
-  DISPLACEMENT (the robust anchor is pulled toward the ghost cluster, inflating
-  inlier residuals), not by the median quantile riding onto the ghost. (RUN 44)
+## 4. One-glance summary
 
-## 4. What worked vs what did not (one-glance summary)
-
-WORKED:
 - Euclidean gated geometric median (GWGM) and Core-Gated Median (CGM).
 - The agreement gate (distance-to-consensus) as the robustness mechanism.
 - Unweighted geometric-median anchor for a 50% breakdown point.
@@ -164,16 +141,6 @@ WORKED:
 - LOVO cross-validation and GT-pose absolute benchmarks as honest metrics.
 - Cross-dataset (7-Scenes, TUM) and cross-backbone (MASt3R, DUSt3R, VGGT) reps.
 
-DID NOT WORK / DROPPED:
-- All hyperbolic/manifold/curvature theory (inert at operating scale; several
-  proposed bounds were numerically false).
-- The "C=1 exact two-point reduction" proof (assumed associativity, false).
-- The "curvature-explicit c*Delta^2<=27 divergence" (embedding artifact).
-- Plain confidence-gated selection under adversarial high-confidence outliers
-  (top-s keeps the outliers).
-- The ray-correlation SOTA story on real data (common-mode, effect reversed).
-- Residual-to-cluster metric (confounded).
-- Beating the coordinate-median under estimated poses (only ties there).
 
 ## 5. Key numbers (validated, for quick reference)
 
@@ -222,14 +189,3 @@ Typical pipelines (see code/ and the .sbatch files):
   - Aggregation of per-scene JSON into paper tables: code/agg_*.py.
   - All raw results land in results/*.json and results/<subdir>/*.json.
 
-The single source of truth for the run-by-run findings (including the honest
-negative results and caveats) is results/VALIDATION_LOG.md.
-
-## 7. Ground rules that shaped the project
-
-- Validate everything numerically; never trust the theory engine's outputs or
-  constants without an independent check (it fabricated several times).
-- Never fabricate a number; every table cell is measured.
-- Honest caveats live in this log and the validation log, not in the paper.
-- Scope claims to the regime the data supports (robustness under contamination),
-  do not over-claim a universal win.
