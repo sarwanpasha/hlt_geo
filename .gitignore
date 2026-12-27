@@ -1,0 +1,34 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Large / raw artifacts (not tracked)
+*.npz
+*.npy
+*.pt
+*.pth
+*.ckpt
+*.pkl
+*.zip
+*.tar
+*.tar.gz
+checkpoints/
+cache/
+hf_cache/
+data/
+
+# Slurm logs
+logs/
+slurm-*.out
+
+# Secrets / environment
+.env
+*.env
+env.sh
+
+# OS / editor
+.DS_Store
+*.swp
