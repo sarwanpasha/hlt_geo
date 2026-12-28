@@ -1,10 +1,10 @@
 """round2_common.py -- Round 2 helpers for the revision experiments.
 
 Batched GPU implementation of the strict 50%-core anisotropic (MCD-style) gated estimators
-introduced in run_job6b_theory_fix.py (StrictCoreAnisoGated), plus diagnostics
+for strict 50%-core anisotropic gated aggregation, plus diagnostics
 (strict-core covariance, Mahalanobis radii, gate values) and large-font plotting defaults.
 
-StrictCoreAnisoGated (job6b), reproduced exactly:
+Strict 50%-core anisotropic gated estimator:
   m0   = unweighted geometric median
   s    = median_i ||x_i - m0||
   core = the k = max(4, ceil(0.5 N)) points closest to m0   (strict 50% core)
@@ -32,7 +32,7 @@ EPS = 1e-12
 
 def _nanmed(v, mask):
     """Median over valid entries, matching numpy.median (average of the two middle values for even counts).
-    torch.nanmedian returns the lower middle value, which differs from the job6b numpy code for even N."""
+    torch.nanmedian returns the lower middle value, which differs from numpy.nanmedian for even N."""
     vm = torch.where(mask, v, torch.full_like(v, float("inf")))
     srt, _ = torch.sort(vm, dim=1)
     n = mask.sum(dim=1).clamp_min(1)
@@ -117,12 +117,12 @@ NEW_METHODS = {
 }
 
 BASELINES = ["conf_mean", "wgm", "coord_median", "huber", "ransac", "gwgm_orig", "cgm_orig", "tc_gwgm", "core_ft_mean"]
-JOB7_METHODS = BASELINES + list(NEW_METHODS.keys())
+ALL_METHODS = BASELINES + list(NEW_METHODS.keys())
 
 
 def run_methods(X_np, w_np, mask_np=None, methods=None, device="cuda", chunk=4096, extra_base=()):
     """Run requested methods. Baselines come from exp_common.run_all_methods_batched (identical to jobs 1-5)."""
-    methods = list(methods or JOB7_METHODS)
+    methods = list(methods or ALL_METHODS)
     M = X_np.shape[0]
     out = {m: np.zeros((M, 3), dtype=np.float64) for m in methods}
     if M == 0:

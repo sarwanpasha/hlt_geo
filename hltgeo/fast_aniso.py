@@ -1,4 +1,4 @@
-"""fast_aniso.py -- fast variants of the anisotropic gated aggregators for job12.
+"""fast_aniso.py -- fast variants of the anisotropic gated aggregators for batched GPU/CPU execution.
 
 Identical to exp_common.batched_aniso_flat_top and round2_common.strict_core_aniso_diag except that
 torch.linalg.eigh (cusolver batched, limited batch size) is replaced by the closed-form 3x3 solver in

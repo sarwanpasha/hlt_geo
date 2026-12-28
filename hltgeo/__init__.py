@@ -1,4 +1,4 @@
-"""hltgeo: gated robust aggregation of neural pointmaps.
+"""hltgeo: anisotropic robust aggregation of 3D point sets.
 
 Public API
 ----------
@@ -7,8 +7,7 @@ aggregate(X, w, method="aniso_mcd_tukey_wgm", mask=None, device=None)
     Methods: see METHODS.
 
 compiled_full_wgm(device=None, compile=True)
-    Return the torch.compile'd fast anisotropic estimator used for the compiled
-    speed benchmark (job 13). Falls back to eager execution if compilation fails.
+    Return the torch.compile'd fast anisotropic estimator for batched GPU/CPU execution. Falls back to eager execution if compilation fails.
 """
 import numpy as np
 import torch
@@ -21,7 +20,7 @@ OURS = ["tc_gwgm", "core_ft_mean", "aniso_mcd_tukey_wgm", "aniso_mcd_tukey_mean"
         "aniso_mcd_ft_wgm", "aniso_mcd_ft_mean", "fast_skip_aniso_wgm", "fast_skip_aniso_mean"]
 METHODS = BASELINES + OURS
 
-# Configuration of the compiled speed benchmark (job 13): flat-top gate, cap 4,
+# Default configuration for the compiled fast anisotropic estimator: flat-top gate, cap 4,
 # adaptive ridge, reduced iteration counts, no agreement skip.
 COMPILED_FULL_KW = dict(tau1=1.0, tau2=3.5, cap=4.0, fusion="wgm", ridge=0.15,
                         adaptive_ridge=True, it_m0=8, it_core=4, it_est=10, skip_tau=0.0)
@@ -77,7 +76,7 @@ def aggregate(X, w=None, method="aniso_mcd_tukey_wgm", mask=None, device=None, c
 
 
 def compiled_full_wgm(device=None, compile=True):
-    """Compiled fast anisotropic WGM estimator (job 13 speed benchmark).
+    """Compiled fast anisotropic WGM estimator.
 
     Returns a callable f(X, w) on torch tensors [M, N, 3], [M, N] -> [M, 3].
     """
